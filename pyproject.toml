@@ -12,7 +12,6 @@ dependencies = [
     "wandb>=0.28.0",
     "deprecated>=3.0.0",
     "opencc-python-reimplemented>=0.1.7",
-    "muon-optimizer",
     "fastparquet>=2026.9.0",
     "torch==2.7.1",
     "torchvision==0.22.1",
